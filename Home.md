@@ -2,9 +2,7 @@ Welcome to the csapAIH wiki!
 ## PARECE que já tá pronto (versão 0.0.7)
 * O pacote pode ser instalado com `devtools::install_github/fulvionedel/csapAIH`
     * em Linux (Ubuntu, ao menos), OS X e rWindows
-* O pacote pode ser instalado a partir de arquivos binários (.zip e .tar.gz) locais ou url
-    * as três plataformas
-    *
+* O pacote pode ser instalado a partir de arquivos binários (.zip e .tar.gz) locais ou url, nas três plataformas
 
 ## TODO coisas IMEDIATAS
 * Revisar o texto das ajudas, especialmente o csapAIH.Rd muita coisa mudou da versão `0.0.5` pra `0.0.7` (v. "ficaram pra trás") que não foi bem documentada
@@ -12,6 +10,8 @@ Welcome to the csapAIH wiki!
     * Não gera o manual, só o latex. Mas esse arquivo é compilado depois sem erro só 'warnings'
     * NÃO ENCONTRO ESSE ERRO, possivelmente relacionado ao acento no nome do autor no DESCRIPTION file :8ball:
     * Mas acho que só é importante pra submissão do pacote que, total, tá em português
+* No rWindows, o 'pop-up' da ajuda que aparece ao escrever o nome da função tem conflito de encoding, aparece com símbolos estranhos.
+    * Na ajuda (`?csapAIH?`) aparece bem.  
 * Depois de tudo, acho que essa tem de ser a versão 0.0.1 e apagar as demais
     * Mudar a versão no DESCRIPTION file
 * Repositório pros arquivos binários
