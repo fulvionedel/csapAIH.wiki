@@ -25,10 +25,8 @@ Welcome to the csapAIH wiki!
 * leitura de arquivos em outros formatos
 
 ## TODO próxima versão
-* Prescindir de Hmisc: rotular as variáveis com algum `attr(var, which='label') <- "kkk"
-
-#### PROPOSTAS e DIVAGAÇÕES
-* Pensar em **pacote** mesmo, não em *função*: quebrar a função em várias, separar suas funcionalidades
+#### Pensar em **pacote** mesmo, não em *função*
+  * quebrar a função em várias, separar suas funcionalidades
     * criar funções específicas, *v.g.* uma pra identificação e leitura do objeto, outra pra classificação do CID, outra juntando as anteriores **(aprender a usar `source()`)**
         * Já iniciei isso: ver o "`lerAIH.R`"
         * Aí quem sabe retomar a leitura de arquivos em outros formatos
