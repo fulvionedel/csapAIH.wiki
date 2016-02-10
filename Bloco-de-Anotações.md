@@ -5,7 +5,6 @@ Welcome to the csapAIH wiki!
 * O pacote pode ser instalado a partir de arquivos binários (.zip e .tar.gz) locais ou url, nas três plataformas
 
 ## TODO coisas IMEDIATAS
-* **Arrumei o erro em sexo ignorado, tem de reconstruir os .tar.gz e .zip**
 * Revisar o texto das ajudas, especialmente o csapAIH.Rd muita coisa mudou da versão `0.0.5` pra `0.0.7` (v. "ficaram pra trás") que não foi bem documentada
 * Mensagem de ERRO do LaTeX na compilação do manual, ao verificar ('check')
     * Não gera o manual, só o latex. Mas esse arquivo é compilado depois sem erro só 'warnings'
