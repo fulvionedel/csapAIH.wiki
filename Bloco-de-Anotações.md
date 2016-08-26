@@ -13,19 +13,20 @@ Welcome to the csapAIH wiki!
 * No rWindows, o 'pop-up' da ajuda que aparece ao escrever o nome da função tem conflito de encoding, aparece com símbolos estranhos.
     * Na ajuda (`?csapAIH?`) aparece bem.  
 * Depois de tudo, acho que essa tem de ser a versão 0.0.1 e apagar as demais
-    * Mudar a versão no DESCRIPTION file
+    * Mudar a versão no DESCRIPTION file - FEITO
 * Repositório pros arquivos binários
     * Ainda não entendi se posso ou devo colocá-los aqui no GitHub, onde e como
-    * *Source forge* é uma alternativa, mas aí ter uma conta no Git Hub e outra no Source Forge??!!
-    * Insistir um pouco mais com a pasta pública do Dropbox, testar isso daí
-    * Ver com a Revista a questão da url
+    * *Source forge* é uma alternativa, mas aí ter uma conta no Git Hub e outra no Source Forge??!! -- CRIADO
+    * Insistir um pouco mais com a pasta pública do Dropbox, testar isso daí -- DESISTI do DROPBOX
+    * Ver com a Revista a questão da url -- O ARTIGO CITA OS LINKS DO GitHub E DO SourceForge
     
 ## Coisas que FICARAM PRA TRÁS
-* leitura de arquivos em outros formatos
+* leitura de arquivos em outros formatos -- RECUPEREI .CSV
 
 ## TODO próxima versão
 #### Pensar em **pacote** mesmo, não em *função*
   * quebrar a função em várias, separar suas funcionalidades
     * criar funções específicas, *v.g.* uma pra identificação e leitura do objeto, outra pra classificação do CID, outra juntando as anteriores **(aprender a usar `source()`)**
         * Já iniciei isso: ver o "`lerAIH.R`"
+        * Trazer pra cá também a "plot_pir(){Rcoisas}"
         * Aí quem sabe retomar a leitura de arquivos em outros formatos
