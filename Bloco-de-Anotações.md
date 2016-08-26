@@ -1,5 +1,5 @@
 Welcome to the csapAIH wiki!
-## Versão 0.0.1)
+## Versão 0.0.1
 * O pacote pode ser instalado com `devtools::install_github/fulvionedel/csapAIH`
     * em Linux (Ubuntu, ao menos), OS X e rWindows
 * O pacote pode ser instalado a partir de arquivos binários (.zip e .tar.gz) locais ou url, nas três plataformas
