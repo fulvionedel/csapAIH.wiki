@@ -27,3 +27,7 @@ Welcome to the csapAIH wiki!
         * Já iniciei isso: ver o "`lerAIH.R`"
         * Trazer pra cá também a "plot_pir(){Rcoisas}"
         * Aí quem sabe retomar a leitura de arquivos em outros formatos
+#### Retornar data frame com frequências de excluídos
+#### Incorporar o pacote `read.dbc`
+  * procurar aqui no github, "danicat"
+
