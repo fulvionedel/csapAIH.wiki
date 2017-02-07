@@ -19,14 +19,18 @@ Welcome to the csapAIH wiki!
     
 ## Coisas que FICARAM PRA TRÁS
 * leitura de arquivos em outros formatos -- RECUPEREI .CSV
+* rever isso com o pacote `read.dbc` >> talvez opção de leitura de arquivo só pra dbc, o resto lê com as outras funções e pacotes
+  - a função leria arquivo dbc ou um objeto (data frame ou fator) no espaço de trabalho
 
 ## TODO próxima versão
+
 #### Pensar em **pacote** mesmo, não em *função*
   * quebrar a função em várias, separar suas funcionalidades
     * criar funções específicas, *v.g.* uma pra identificação e leitura do objeto, outra pra classificação do CID, outra juntando as anteriores **(aprender a usar `source()`)**
         * Já iniciei isso: ver o "`lerAIH.R`"
         * Trazer pra cá também a "plot_pir(){Rcoisas}"
         * Aí quem sabe retomar a leitura de arquivos em outros formatos
+
 #### Retornar data frame com frequências de excluídos
 #### Incorporar o pacote `read.dbc`
   * procurar aqui no github, "danicat"
