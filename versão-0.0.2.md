@@ -4,3 +4,5 @@
     * `descreveCSAP` constrói uma tabela com frequências absolutas e relativas dos grupos de causa
     * `desenhaCSAP` constrói um gráfico de barras horizontais dos grupos de causa, com `ggplot2`
     * `nomesgrupos` lista os 19 grupos de causa da lista brasileira
+
+![](https://github.com/fulvionedel/csapAIH/blob/master/docs/desenhaCSAP2.jpeg)
