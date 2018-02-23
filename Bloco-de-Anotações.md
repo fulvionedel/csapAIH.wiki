@@ -8,16 +8,13 @@ Welcome to the csapAIH wiki!
 
 ## TODO coisas IMEDIATAS
 * Revisar o texto das ajudas, especialmente o csapAIH.Rd muita coisa mudou da versão `0.0.5` pra `0.0.7` (v. "ficaram pra trás") que não foi bem documentada
-* Mensagem de ERRO do LaTeX na compilação do manual, ao verificar ('check')
-    * Não gera o manual, só o latex. Mas esse arquivo é compilado depois sem erro só 'warnings'
-    * NÃO ENCONTRO ESSE ERRO, possivelmente relacionado ao acento no nome do autor no DESCRIPTION file :8ball:
-    * Mas acho que só é importante pra submissão do pacote que, total, tá em português
+    * acho que tá
 * No rWindows, o 'pop-up' da ajuda que aparece ao escrever o nome da função tem conflito de encoding, aparece com símbolos estranhos.
     * Na ajuda (`?csapAIH?`) aparece bem.  
+    * tirei os acentos em  alguns títulos
 * Repositório pros arquivos binários
     * Ainda não entendi se posso ou devo colocá-los aqui no GitHub, onde e como
-    * *Source forge* é uma alternativa, mas aí ter uma conta no Git Hub e outra no Source Forge??!! -- CRIADO
-    * Ver com a Revista a questão da url -- O ARTIGO CITA OS LINKS DO GitHub E DO SourceForge
+    * Essa é uma das funções da "release"?
     
 ## TODO próxima versão
 
